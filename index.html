@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystery Number Guesser</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+         
+
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-magic"></i> Mystery Number Guesser</h1>
+            <p>I'm thinking of a number between 1 and 100. Can you guess it? The fewer attempts, the higher your score!</p>
+        </div>
+        
+        <div class="theme-selector">
+            <button class="theme-btn theme-dark active" data-theme="dark">
+                <i class="fas fa-moon"></i> Dark
+            </button>
+            <button class="theme-btn theme-light" data-theme="light">
+                <i class="fas fa-sun"></i> Light
+            </button>
+            <button class="theme-btn theme-purple" data-theme="purple">
+                <i class="fas fa-crown"></i> Purple
+            </button>
+            <button class="theme-btn theme-cyber" data-theme="cyber">
+                <i class="fas fa-robot"></i> Cyber
+            </button>
+            <button class="theme-btn theme-sunset" data-theme="sunset">
+                <i class="fas fa-sunset"></i> Sunset
+            </button>
+        </div>
+        
+        <div class="game-card">
+            <div class="game-info">
+                <div class="info-box">
+                    <div class="info-label">Attempts</div>
+                    <div class="info-value" id="attempts">0</div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">Score</div>
+                    <div class="info-value" id="score">100</div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">Range</div>
+                    <div class="info-value">1-100</div>
+                </div>
+            </div>
+            
+            <div class="guess-section">
+                <div class="guess-input-container">
+                    <input type="number" id="guessInput" class="guess-input" min="1" max="100" placeholder="?" autofocus>
+                    <button id="submitBtn" class="action-btn submit-btn">
+                        <i class="fas fa-paper-plane"></i> Submit Guess
+                    </button>
+                    <button id="resetBtn" class="action-btn reset-btn">
+                        <i class="fas fa-redo"></i> New Game
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hint-section">
+                <div class="hint-text" id="hintText">Enter your first guess above!</div>
+            </div>
+            
+            <div class="result-section">
+                <div class="result-text" id="resultText">
+                    <i class="fas fa-gamepad"></i> Ready to play!
+                </div>
+            </div>
+            
+            <div class="guess-history">
+                <div class="history-title">
+                    <i class="fas fa-history"></i> Guess History
+                </div>
+                <div class="history-list" id="historyList">
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Designed with <i class="fas fa-heart" style="color:#ff7675;"></i> | Score = 100 - Number of Attempts</p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+
+</body>
+</html>
